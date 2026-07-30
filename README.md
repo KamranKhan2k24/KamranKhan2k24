@@ -8,7 +8,7 @@
 
 <p align="center">
 I enjoy transforming ideas into practical applications using modern technologies.
-Currently focused on Data Science, Full-Stack Development, and writing clean, maintainable code.
+Currently focused on Data Science, and writing clean, maintainable code.
 </p>
 
 
